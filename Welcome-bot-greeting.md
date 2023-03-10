@@ -23,7 +23,7 @@ Channels - In game / discord
 Fleet rules
 
 1. You need to wait in assigned channel if not signed on flight list
-1. You must fly one of the fits provided or receive FC approval
+1. You must fly one of the fits provided or receive FC approval - see in game channel for fitting channels
 1. You must be able to listen to FC in voice to fly with us
 1. You must follow the FC tags / verbal calls for killing priority unless noted by FC
 1. When approaching beacon to enter alone - you must request, "FC: Gate Status", do not mention color
