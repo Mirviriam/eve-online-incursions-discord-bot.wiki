@@ -22,8 +22,10 @@ Channels - In game / discord
 
 Fleet rules
 
-1. You need to wait in assigned channel if not signed on flight list
-1. You must fly one of the fits provided or receive FC approval - see in game channel for fitting channels
+1. You need to wait in assigned waitlist channel if not signed on flight list
+1. Don't fleet up if your corporation is at war / wardecked or if you have kill mails as we can't help you if ganked
+1. Don't assist if players gank someone as you become free kill (rep/webs/attacking)
+1. You must fly one of the fits provided or receive FC approval - see in game channel "W.I.G" for fitting channels
 1. You must be able to listen to FC in voice to fly with us
 1. You must follow the FC tags / verbal calls for killing priority unless noted by FC
 1. When approaching beacon to enter alone - you must request, "FC: Gate Status", do not mention color
@@ -37,3 +39,7 @@ Kill priorities, General site information, Further reading
 1.  NMC - https://wiki.eveuniversity.org/Nation_Mining_Colony#Priorities
 1.  NCO - https://wiki.eveuniversity.org/Nation_Commander_Outpost#Priorities
 1.  Further reading - https://wiki.eveuniversity.org/Incursion_sites
+
+Logistics
+
+1. Don't move your ships in characters under war declarations (wardecked)
